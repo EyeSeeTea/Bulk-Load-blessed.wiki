@@ -2,6 +2,8 @@
 - [À propos de Bulk Load](#--propos-de-bulk-load)
 - [Interface](#interface)
 - [Cas d’utilisation](#cas-d-utilisation)
+- [Credits](#credits)
+- [Contributions](#contributions)
 
 # Intro
 
@@ -38,3 +40,14 @@ Il existe un certain nombre de situations où vous pourriez avoir besoin d’uti
 - Il n’y a pas de moyen facile d’accéder à l’instance DHIS2, par exemple par manque d’infrastructure ou de connectivité. Dans ce cas, les tableurs offrent une solution standard presque aussi efficace que la saisie directe des données dans le DHIS2.
 - Vous voulez un seul formulaire pour entrer les données de plusieurs OU à la fois.
 - Vous ne voulez pas donner accès aux données existantes dans l’instance DHIS2 pour des raisons de sécurité ou de confidentialité, mais vous devez saisir les données recueillies par un utilisateur.
+
+# Crédits 
+
+Ce travail a été financé par le [Programme mondial de lutte antipaludique ](https://www.who.int/malaria/en/). Si vous l’appréciez, veuillez les contacter pour leur remercier ;)
+
+# Contributions
+
+Comme tout autre logiciel de EyeSeeTea, il est à source ouverte (licence publique générale GNU v3.0). Utilisez-le autant que vous voulez à votre propre responsabilité.
+
+Le code-source est [disponible sur GitHub. ](https://github.com/EyeSeeTea/Bulk-Load-blessed) Nous sommes réceptifs à toute contribution, donc si vous en avez, n’hésitez pas à nous envoyer votre code. 
+
