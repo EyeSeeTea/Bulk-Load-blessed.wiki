@@ -2,6 +2,8 @@
 - [Sobre Bulk Load](#about-bulk-load)
 - [Interfaz](#interface)
 - [Casos de uso](#use-cases)
+- [Creditos](#creditos)
+- [Contribuciones](#contribuciones)
 
 # Introducción
 
@@ -38,3 +40,13 @@ Hay una serie de situaciones en las que es posible que necesite utilizar Bulk Lo
 - En caso de que no exista una forma fácil de acceder a la instancia DHIS2, como cuando hay falta de infraestructura o de conectividad. En este caso, las hojas de cálculo ofrecen una solución estándar casi tan eficiente como ingresar los datos directamente en DHIS2.
 - Cuando desea que un solo formulario sea usado para introducir datos para varias unidades organizativas a la vez.
 - Cuando no desea proporcionar acceso a los datos existentes en la instancia DHIS2 por razones de seguridad o privacidad, pero necesita introducir los datos recopilados por un usuario.
+
+# Creditos
+
+Este trabajo ha sido financiado por el [Programa Global de Malaria de la](https://www.who.int/malaria/en/) Organización Mundial de la Salud. Si te gusta, contáctales para agradecerselo ;)
+
+# Contribuciones
+
+Como cualquier otro software EyeSeeTea, este es de código abierto (Licencia Pública General GNU v3.0) Úsalo bajo tu propia responsabilidad tanto como desees.
+
+El código fuente está [disponible en github](https://github.com/EyeSeeTea/Bulk-Load-blessed). Estamos muy contentos de recibir cualquier contribución, así que, si tienes algo que aportar, no dudes en enviarnos tu código.
