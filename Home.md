@@ -42,11 +42,11 @@ There are a number of situations where you might need to use Bulk Load:
 - You want a single form to enter data for multiple OUs at a time.
 - You don't want to provide access to the existing data in the DHIS2 instance for security or privacy reasons, but you need to input data gathered by a user.
 
-### Credits
+# Credits
 
 This work has been funded by the [Global Malaria Programme of WHO](https://www.who.int/malaria/en/). If you like it, please contact them to say thanks ;)
 
-### Contributions
+# Contributions
 
 Like every other EyeSeeTea software, this is open source (GNU General Public License v3.0) Use it at your own responsibility as much as you want.
 
