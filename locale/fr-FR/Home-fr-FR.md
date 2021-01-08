@@ -2,8 +2,8 @@
 - [À propos de Bulk Load](#--propos-de-bulk-load)
 - [Interface](#interface)
 - [Cas d’utilisation](#cas-d-utilisation)
-- [Credits](#credits)
-- [Contributions](#contributions)
+- [Credits](#Crédits)
+- [Contributions](#Contributions)
 
 # Intro
 
