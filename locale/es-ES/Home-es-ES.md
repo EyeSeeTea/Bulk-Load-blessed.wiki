@@ -1,6 +1,6 @@
 **[Bulk Load App](https://eyeseetea.github.io/Bulk-Load-blessed/index_es.html)** es una aplicación web DHIS2 parte de la [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) para interconectar de forma sencilla archivos DHIS2 y Excel. 
 
-**¿Por qué usar Bulk Load? **
+## ¿Por qué usar Bulk Load?
 
 - Generación automática de archivos de Excel: No requiere mapeo manual entre los datos de DHIS y las columnas del archivo de Excel.
 - **Validación**: Las celdas del archivo Excel resultante incluyen validaciones según el tipo de datos: números, conjuntos de opciones, cadenas, fechas, etc.
@@ -19,7 +19,7 @@
   <a href="https://www.youtube.com/watch?v=XaalL_zX4H8"><img width="600" src="https://github.com/EyeSeeTea/Bulk-Load-blessed/assets/108925044/3915205f-5072-4b26-80f4-022d7782fb02" alt="youtube tutorial screenshot"></a>
 </div>
 
-# Interfaz
+## Interfaz
 
 La interfaz de Bulk Load ofrece cuatro secciones principales:
 
@@ -28,9 +28,9 @@ La interfaz de Bulk Load ofrece cuatro secciones principales:
 - **Themes** diseña una apariencia visual personalizada para el archivo de Excel
 - **Settings** configura y define las opciones de plantilla de Bulk Load disponibles.
 
-![intro/Untitled.png](intro/Untitled.png)
+![Screenshot]( https://raw.githubusercontent.com/wiki/EyeSeeTea/Bulk-Load-blessed/intro/Untitled.png)
 
-# Casos de uso
+## Casos de uso
 
 Hay una serie de situaciones en las que es posible que necesite utilizar Bulk Load:
 
