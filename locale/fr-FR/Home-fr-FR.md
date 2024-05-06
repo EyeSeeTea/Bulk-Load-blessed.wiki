@@ -1,8 +1,4 @@
-- [Interface](#interface)
-- [Cas d’utilisation](#cas-d-utilisation)
-- [Contributions](#Contributions)
-
-Bulk Load est une application DHIS2 pour l’interconnexion des fichiers DHIS2 et Excel. 
+Bulk Load est une application Web DHIS2 faisant partie de [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) pour l'interconnexion de DHIS2 et de fichiers Excel.
 
 ## Bulk Load, une solution intéressante
 
@@ -11,7 +7,7 @@ Bulk Load est une application DHIS2 pour l’interconnexion des fichiers DHIS2 e
 - Thèmes : Vous pouvez personnaliser la couleur et l’apparence d'Excel résultant, y compris un en-tête personnalisé.
 - **Avancé** : Si vous avez besoin de modèles personnalisés, vous pouvez les construire en déployant un effort minimal pour le développement.
 
-## Video Tutoriales
+## Tutoriels vidéo
 
 ### User Tutorial
 <div align="center">
