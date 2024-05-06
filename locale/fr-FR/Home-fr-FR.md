@@ -1,27 +1,29 @@
-- [Intro](#intro)
-- [À propos de Bulk Load](#--propos-de-bulk-load)
 - [Interface](#interface)
 - [Cas d’utilisation](#cas-d-utilisation)
-- [Credits](#Crédits)
 - [Contributions](#Contributions)
 
-# Intro
+Bulk Load est une application DHIS2 pour l’interconnexion des fichiers DHIS2 et Excel. 
 
-# À propos de Bulk Load
-
-Bulk Load est une application DHIS2 pour l’interconnexion des fichiers DHIS2 et Excel. Il le fait en deux étapes :
-
-1. Génère des modèles : Création de fichiers Excel pour un ensemble de données ou un programme particulier, prêts à être remplis avec des données.
-2. Importe les données de ces modèles.
-
-Plusieurs innovations font de Bulk Load une solution intéressante :
+## Bulk Load, une solution intéressante
 
 - Excel généré automatiquement : Il n’est pas nécessaire d’effectuer un mapping manuel entre les données DHIS et les colonnes du fichier Excel.
 - **Validation** : Les cellules du fichier Excel résultant incluent une validation en fonction du type de données : nombres, jeux d’options, chaînes de caractères, dates, etc.
 - Thèmes : Vous pouvez personnaliser la couleur et l’apparence d'Excel résultant, y compris un en-tête personnalisé.
 - **Avancé** : Si vous avez besoin de modèles personnalisés, vous pouvez les construire en déployant un effort minimal pour le développement.
 
-# Interface
+## Video Tutoriales
+
+### User Tutorial
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=iscozfzK6NU"><img width="600" src="https://github.com/EyeSeeTea/Bulk-Load-blessed/assets/108925044/2f09b08c-971b-455c-b480-88b336f8c379" alt="youtube tutorial screenshot"></a>
+</div>
+
+### Admin Tutorial
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=XaalL_zX4H8"><img width="600" src="https://github.com/EyeSeeTea/Bulk-Load-blessed/assets/108925044/3915205f-5072-4b26-80f4-022d7782fb02" alt="youtube tutorial screenshot"></a>
+</div>
+
+## Interface
 
 L’interface de Bulk Load offre quatre sections principales :
 
@@ -30,9 +32,9 @@ L’interface de Bulk Load offre quatre sections principales :
 - **Thèmes** concevoir un aspect visuel personnalisé pour le fichier Excel
 - **Réglages** configure et définit les options disponibles pour les modèles Bulk Load.
 
-![intro/Untitled.png](intro/Untitled.png)
+![Screenshot]( https://raw.githubusercontent.com/wiki/EyeSeeTea/Bulk-Load-blessed/intro/Untitled.png)
 
-# Cas d’utilisation
+## Cas d’utilisation
 
 Il existe un certain nombre de situations où vous pourriez avoir besoin d’utiliser Bulk Load :
 
@@ -40,10 +42,6 @@ Il existe un certain nombre de situations où vous pourriez avoir besoin d’uti
 - Il n’y a pas de moyen facile d’accéder à l’instance DHIS2, par exemple par manque d’infrastructure ou de connectivité. Dans ce cas, les tableurs offrent une solution standard presque aussi efficace que la saisie directe des données dans le DHIS2.
 - Vous voulez un seul formulaire pour entrer les données de plusieurs OU à la fois.
 - Vous ne voulez pas donner accès aux données existantes dans l’instance DHIS2 pour des raisons de sécurité ou de confidentialité, mais vous devez saisir les données recueillies par un utilisateur.
-
-# Crédits 
-
-Ce travail a été financé par le [Programme mondial de lutte antipaludique ](https://www.who.int/malaria/en/). Si vous l’appréciez, veuillez les contacter pour leur remercier ;)
 
 # Contributions
 
