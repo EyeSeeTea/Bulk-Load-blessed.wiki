@@ -39,9 +39,6 @@ Hay una serie de situaciones en las que es posible que necesite utilizar Bulk Lo
 - Cuando desea que un solo formulario sea usado para introducir datos para varias unidades organizativas a la vez.
 - Cuando no desea proporcionar acceso a los datos existentes en la instancia DHIS2 por razones de seguridad o privacidad, pero necesita introducir los datos recopilados por un usuario.
 
-# Creditos
-
-Este trabajo ha sido financiado por el [Programa Global de Malaria de la](https://www.who.int/malaria/en/) Organización Mundial de la Salud. Si te gusta, contáctales para agradecerselo ;)
 
 # Contribuciones
 
