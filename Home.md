@@ -1,23 +1,11 @@
-- [Intro](#intro)
-- [About Bulk Load](#about-bulk-load)
-- [Interface](#interface)
-- [Use cases](#use-cases)
-- [Credits](#credits)
-- [Contributions](#contributions)
+**[Bulk Load App](https://eyeseetea.github.io/Bulk-Load-blessed/)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) for the interconnection of DHIS2 and Excel files. It does so in two steps:
 
-# Intro
-
-
-# About Bulk Load
-
-Bulk Load is a DHIS2 application for the interconnection of DHIS2 and Excel files. It does so in two steps:
-
-1. Generates templates: Created Excel files for a particular dataset or program ready to be filled with data.
+1. Generates templates: Excel files for a dataset or program ready to be filled with data.
 2. Imports data from those templates.
 
 Several innovations make Bulk Load an attractive solution:
 
-- Auto-generated excel: It doesn't require manual mapping between the DHIS data and excel file columns.
+- Auto-generated excel: It doesn't require manual mapping between the DHIS2 data and excel file columns.
 - **Validation**: Cells in the resulting Excel file include validation according to the type of data: numbers, options sets, strings, dates, etc
 - Themes: You can customize the colour and appearance of the resulting excel, including a custom header.
 - **Advanced**: If you need custom templates, you can build them with a minimal development effort.
@@ -42,12 +30,3 @@ There are a number of situations where you might need to use Bulk Load:
 - You want a single form to enter data for multiple OUs at a time.
 - You don't want to provide access to the existing data in the DHIS2 instance for security or privacy reasons, but you need to input data gathered by a user.
 
-# Credits
-
-This work has been funded by the [Global Malaria Programme of WHO](https://www.who.int/malaria/en/). If you like it, please contact them to say thanks ;)
-
-# Contributions
-
-Like every other EyeSeeTea software, this is open source (GNU General Public License v3.0) Use it at your own responsibility as much as you want.
-
-The source code is [available at GitHub](https://github.com/EyeSeeTea/Bulk-Load-blessed) We are very happy to receive any contribution, so please if you have yours, don't hesitate to send us your code. 
