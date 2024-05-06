@@ -29,6 +29,8 @@ The bulk load interface offers four main sections:
 - **Themes** design a custom visual appearance for the excel file
 - **Settings** configure and define the available Bulk Load template options.
 
+![Screenshot]( https://raw.githubusercontent.com/wiki/EyeSeeTea/Bulk-Load-blessed/intro/Untitled.png)
+
 ## Use cases
 
 There are a number of situations where you might need to use Bulk Load:
