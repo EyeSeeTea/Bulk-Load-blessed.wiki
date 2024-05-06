@@ -2,9 +2,9 @@
 
 ## Why use Bulk Load?
 
-- Auto-generated excel: It doesn't require manual mapping between the DHIS2 data and excel file columns.
+- **Auto-generated excel**: It doesn't require manual mapping between the DHIS2 data and excel file columns.
 - **Validation**: Cells in the resulting Excel file include validation according to the type of data: numbers, options sets, strings, dates, etc
-- Themes: You can customize the colour and appearance of the resulting excel, including a custom header.
+- **Themes**: You can customize the colour and appearance of the resulting excel, including a custom header.
 - **Advanced**: If you need custom templates, you can build them with a minimal development effort.
 
 ## Video Tutorials
