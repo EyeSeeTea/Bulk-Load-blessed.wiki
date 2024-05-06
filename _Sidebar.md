@@ -4,6 +4,7 @@
 ***
 
 
+* [Intro](Home) 
 * [Installation](Installation)
 * [Bulk Load Configuration](Bulk-Load-Configuration)
 * [Create and download template](Create-and-download-template)
