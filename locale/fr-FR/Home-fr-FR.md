@@ -39,7 +39,7 @@ Il existe un certain nombre de situations où vous pourriez avoir besoin d’uti
 - Vous voulez un seul formulaire pour entrer les données de plusieurs OU à la fois.
 - Vous ne voulez pas donner accès aux données existantes dans l’instance DHIS2 pour des raisons de sécurité ou de confidentialité, mais vous devez saisir les données recueillies par un utilisateur.
 
-# Contributions
+## Contributions
 
 Comme tout autre logiciel de EyeSeeTea, il est à source ouverte (licence publique générale GNU v3.0). Utilisez-le autant que vous voulez à votre propre responsabilité.
 
