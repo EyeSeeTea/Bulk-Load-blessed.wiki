@@ -1,7 +1,4 @@
-**[Bulk Load App](https://eyeseetea.github.io/Bulk-Load-blessed/)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) for the interconnection of DHIS2 and Excel files. It does so in two steps:
-
-1. Generates templates: Excel files for a dataset or program ready to be filled with data.
-2. Imports data from those templates.
+**[Bulk Load App](https://eyeseetea.github.io/Bulk-Load-blessed/)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) for the interconnection of DHIS2 and Excel files.
 
 Several innovations make Bulk Load an attractive solution:
 
@@ -9,6 +6,7 @@ Several innovations make Bulk Load an attractive solution:
 - **Validation**: Cells in the resulting Excel file include validation according to the type of data: numbers, options sets, strings, dates, etc
 - Themes: You can customize the colour and appearance of the resulting excel, including a custom header.
 - **Advanced**: If you need custom templates, you can build them with a minimal development effort.
+
 
 # Interface
 
@@ -18,8 +16,6 @@ The bulk load interface offers four main sections:
 - **Import** **data** loads data from an excel file
 - **Themes** design a custom visual appearance for the excel file
 - **Settings** configure and define the available Bulk Load template options.
-
-![intro/Untitled.png](intro/Untitled.png)
 
 # Use cases
 
