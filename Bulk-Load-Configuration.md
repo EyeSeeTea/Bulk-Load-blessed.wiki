@@ -9,11 +9,12 @@
 
 # Bulk Load Configuration
 
+
+You can access the Bulk Load configuration page through the "settings" option in the menu. The users with access to the administrator settings panel can configure what it is available when creating a template. 
+
 This is the Bulk Load configuration page.
 
-The users with access to the administrator settings panel can configure what it is available when creating a template.
-
-![bulkloadconfiguration/Untitled.png](bulkloadconfiguration/Untitled.png)
+![bulk_upload_conf_settings png](https://github.com/user-attachments/assets/fd6e94ba-c488-4a93-9bea-4d3c0afd5c19)
 
 # Data model
 
