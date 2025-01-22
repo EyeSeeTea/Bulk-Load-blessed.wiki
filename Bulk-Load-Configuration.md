@@ -18,11 +18,11 @@ This is the Bulk Load configuration page.
 
 # Data model
 
-The Bulk Load Admin can select between allowing users to explore multiple models or just one. Your organisation might decide that excel files are only a valid method to gather aggregated data but not events because, for example, there is an android app or another interface available. In this case, the Bulk Load Admin would disable "Program".
+The Bulk Load Admin can select between allowing users to explore multiple models or just one. Your organisation might decide that excel files are only a valid method to gather aggregated data but not events because, for example, there is an android app or another interface available. In this case, the Bulk Load Admin would disable "Program". Also, in case it is needed, it also provides the option to download the template in multiple languages.
 
 If more than one model is available users can filter in the "download template" tab:
 
-![bulkloadconfiguration/Untitled%201.png](bulkloadconfiguration/Untitled%201.png)
+![bulk_load_datamodel png](https://github.com/user-attachments/assets/58576584-5197-4197-96d3-d54028da9072)
 
 If only one model is available this selection box disapears.
 
